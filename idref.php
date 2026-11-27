@@ -101,8 +101,7 @@ class IdRef extends Plugins
             });
             </script>
         ';
-
-	if (false !== $context['idref_report_to_email'] && false !== $context['idref_report_from_email'] ){
+	if ((int) $context['status'] > 0 && false !== $context['idref_report_to_email'] && false !== $context['idref_report_from_email'] ){
             $idref_widget .= '<hr class="idref"/><div class="report_issue"><button class="idref info" id="idref-report">'.getlodeltextcontents('idref_report_issue', 'edition').'</button></div>';
             $idref_widget .= '
 	    <script>
